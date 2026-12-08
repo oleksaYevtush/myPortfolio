@@ -44,15 +44,15 @@ const HeroSection = () => {
                 Certificates
               </span>
             </Link>
-            <Link
-              href="https://drive.google.com/file/d/1-LWTRxebrPa34FBlES8s-qQEZhNhIX4Q/view?usp=sharing"
+            <a
+              href="/assets/aistudio/CV_Frontend_Yevtushenko_O_7f564b53.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="z-10 inline-block px-1 py-1 text-[#e0cbe1] rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 hover:shadow-lg hover:shadow-pink-500/25">
               <span className="font-title block bg-[#180f1f] hover:bg-transparent hover:text-white rounded-full px-6 py-2.5 transition-colors duration-300 text-center font-medium">
                 View CV
               </span>
-            </Link>
+            </a>
           </div>
         </motion.div>
         <motion.div
