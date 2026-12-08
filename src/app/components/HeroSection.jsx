@@ -45,7 +45,7 @@ const HeroSection = () => {
               </span>
             </Link>
             <a
-              href="/assets/aistudio/CV_Frontend_Yevtushenko_O_7f564b53.pdf"
+              href="/assets/aistudio/CV_Frontend_Yevtushenko_O_8ff90942.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="z-10 inline-block px-1 py-1 text-[#e0cbe1] rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 hover:shadow-lg hover:shadow-pink-500/25">
