@@ -66,7 +66,7 @@ const EmailSection = () => {
         <HangingPixelPlant className="hidden sm:block absolute -top-6 left-4 lg:left-8 z-20" />
         <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
           <Image
-            src="/images/connect.webp"
+            src="/assets/aistudio/connect_2dc31450.png"
             alt="Connect with Oleksandra"
             fill
             sizes="(max-width: 640px) 256px, (max-width: 1024px) 320px, 384px"
