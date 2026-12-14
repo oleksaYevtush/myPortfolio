@@ -4,18 +4,19 @@ import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import { HangingPixelPlant, CozyCatCompanion, SteamingCoffeeCup } from "./CozyDecor";
 
 const HeroSection = () => {
   return (
-    <section className="py-8 sm:py-12 md:py-16 lg:py-20 relative">
+    <section className="py-6 sm:py-10 md:py-14 lg:py-16 relative">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
           className="relative z-10 lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start">
-          <h1 className="mb-4 text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#f0e2f1] leading-tight">
-            <span className="text-transparent font-title bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-purple-200">
+          <h1 className="mb-4 text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#faf3e6] leading-tight">
+            <span className="text-transparent font-title bg-clip-text bg-gradient-to-r from-[#ffdd8a] via-[#f6ad55] to-[#e07a3d]">
               Hello, I&apos;m{" "}
             </span>
             <br className="hidden sm:inline" />
@@ -31,16 +32,16 @@ const HeroSection = () => {
               wrapper="span"
               speed={50}
               repeat={Infinity}
-              className="font-title text-pink-300" />
+              className="font-title text-[#f6c46c]" />
           </h1>
-          <p className="text-[#e0cbe1] text-base sm:text-lg mb-6 max-w-xl font-title">
+          <p className="text-[#e6d5c3] text-base sm:text-lg mb-6 max-w-xl font-title">
             Junior Frontend Developer transitioning into tech from healthcare, bringing a problem-solving mindset and a growing set of skills in React, JavaScript, and responsive design
           </p>
           <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto justify-center lg:justify-start">
             <Link
               href="#certificate"
-              className="z-10 inline-block px-1 py-1 text-white transition-all duration-300 rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 hover:shadow-lg hover:shadow-purple-500/25">
-              <span className="font-title block bg-[#180f1f] hover:bg-transparent rounded-full px-6 py-2.5 transition-colors duration-300 text-center font-medium">
+              className="z-10 inline-block px-1 py-1 text-[#faf3e6] transition-all duration-300 rounded-full bg-gradient-to-br from-[#e07a3d] to-[#f6c46c] hover:shadow-lg hover:shadow-amber-500/25">
+              <span className="font-title block bg-[#1a110b] hover:bg-transparent hover:text-[#1a110b] rounded-full px-6 py-2.5 transition-colors duration-300 text-center font-medium">
                 Certificates
               </span>
             </Link>
@@ -48,8 +49,8 @@ const HeroSection = () => {
               href="/assets/aistudio/CV_Frontend_Yevtushenko_O_8ff90942.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="z-10 inline-block px-1 py-1 text-[#e0cbe1] rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 hover:shadow-lg hover:shadow-pink-500/25">
-              <span className="font-title block bg-[#180f1f] hover:bg-transparent hover:text-white rounded-full px-6 py-2.5 transition-colors duration-300 text-center font-medium">
+              className="z-10 inline-block px-1 py-1 text-[#f3e6d8] rounded-full bg-gradient-to-br from-[#73a86b] to-[#f6c46c] hover:shadow-lg hover:shadow-orange-500/25">
+              <span className="font-title block bg-[#1a110b] hover:bg-transparent hover:text-[#1a110b] rounded-full px-6 py-2.5 transition-colors duration-300 text-center font-medium">
                 View CV
               </span>
             </a>
@@ -59,9 +60,10 @@ const HeroSection = () => {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="relative z-10 lg:col-span-5 flex justify-center items-center">
-          <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-96 lg:h-96 rounded-full overflow-hidden p-1 bg-gradient-to-tr from-purple-600 via-pink-500 to-purple-400 shadow-2xl shadow-purple-900/40">
-            <div className="w-full h-full rounded-full overflow-hidden bg-[#180f1f] relative">
+          className="relative z-10 lg:col-span-5 flex flex-col justify-center items-center gap-4">
+          <HangingPixelPlant className="hidden sm:block absolute -top-8 right-2 lg:-right-2 z-20" />
+          <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-96 lg:h-96 rounded-full overflow-hidden p-1.5 bg-gradient-to-tr from-[#e07a3d] via-[#f6c46c] to-[#73a86b] shadow-2xl shadow-amber-950/60">
+            <div className="w-full h-full rounded-full overflow-hidden bg-[#1a110b] relative">
               <Image
                 src="/assets/aistudio/Gemini_Generated_Image_ru72yjru72yjru72_e0a2f510.jpeg"
                 alt="Oleksandra Yevtusenko - Frontend Developer"
@@ -71,6 +73,10 @@ const HeroSection = () => {
                 priority
               />
             </div>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <CozyCatCompanion />
+            <SteamingCoffeeCup />
           </div>
         </motion.div>
       </div>

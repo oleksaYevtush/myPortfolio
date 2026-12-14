@@ -18,7 +18,7 @@ const Container = styled(motion.div)`
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: #120b18;
+  background-color: #1a110b;
 
   @media (max-width: 48em) {
     svg {
@@ -35,7 +35,7 @@ const Container = styled(motion.div)`
     stroke-linecap: round;
     g {
       path {
-        stroke: #fbcfe8;
+        stroke: #ffdd8a;
       }
     }
   }
@@ -72,7 +72,7 @@ const textVariants = {
 
 const Text = styled(motion.span)`
   font-size: 1.25rem;
-  color: #f0e2f1;
+  color: #faf3e6;
   font-family: 'Title', sans-serif;
   padding-top: 1rem;
   letter-spacing: 0.05em;

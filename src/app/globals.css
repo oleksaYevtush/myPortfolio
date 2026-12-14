@@ -15,16 +15,16 @@
 }
 
 :root {
-  --foreground-rgb: 240, 240, 240;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 240, 240, 240;
+  --foreground-rgb: 250, 243, 230;
+  --background-start-rgb: 26, 17, 11;
+  --background-end-rgb: 61, 35, 22;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --foreground-rgb: 240, 240, 240;
-    --background-start-rgb: 37, 37, 37;
-    --background-end-rgb: 116, 68, 120;
+    --foreground-rgb: 250, 243, 230;
+    --background-start-rgb: 26, 17, 11;
+    --background-end-rgb: 61, 35, 22;
   }
 }
 
@@ -61,7 +61,7 @@ body {
   width: 36px;
   height: 36px;
   background-color: transparent;
-  border: 2px solid #b074cb;
+  border: 2px solid #f6c46c;
   border-radius: 50%;
   pointer-events: none;
   transform-origin: 50% 50%;

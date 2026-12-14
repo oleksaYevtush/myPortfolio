@@ -8,7 +8,7 @@ const variants = {
 };
 
 const TabButton = ({ active, selectTab, children, icon }) => {
-  const buttonClasses = active ? "text-white" : "text-[#9d89a4] hover:text-[#d4c1da]";
+  const buttonClasses = active ? "text-[#faf3e6]" : "text-[#b89c82] hover:text-[#e8d7c5]";
 
   return (
     <button
@@ -25,7 +25,7 @@ const TabButton = ({ active, selectTab, children, icon }) => {
         animate={active ? "active" : "default"}
         variants={variants}
         transition={{ duration: 0.3 }}
-        className="h-1 mt-2 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full"
+        className="h-1 mt-2 bg-gradient-to-r from-[#e07a3d] to-[#f6c46c] rounded-full"
       />
     </button>
   );

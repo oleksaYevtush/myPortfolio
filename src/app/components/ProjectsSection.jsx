@@ -126,10 +126,10 @@ const ProjectsSection = () => {
 
   return (
     <section id="projects" className="py-8 sm:py-16">
-      <h2 className="mb-6 sm:mb-8 text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-white font-title">
+      <h2 className="mb-6 sm:mb-8 text-3xl sm:text-4xl lg:text-5xl font-bold text-center font-title text-transparent bg-clip-text bg-gradient-to-r from-[#ffdd8a] via-[#f6ad55] to-[#e07a3d]">
         My Projects
       </h2>
-      <div className="flex flex-row flex-wrap items-center justify-center gap-2 py-4 sm:py-6 text-white">
+      <div className="flex flex-row flex-wrap items-center justify-center gap-2 py-4 sm:py-6 text-[#faf3e6]">
         <ProjectTag
           onClick={handleTagChange}
           name="All"

@@ -32,8 +32,8 @@ const Cursor = () => {
       if (e.target.closest('a, button, input, textarea, [role="button"]')) {
         gsap.to(cursor, {
           scale: 1.6,
-          backgroundColor: "rgba(168, 85, 247, 0.25)",
-          borderColor: "#d8b4fe",
+          backgroundColor: "rgba(246, 196, 108, 0.25)",
+          borderColor: "#ffdd8a",
           duration: 0.2,
         });
       }
@@ -44,7 +44,7 @@ const Cursor = () => {
         gsap.to(cursor, {
           scale: 1,
           backgroundColor: "transparent",
-          borderColor: "#b074cb",
+          borderColor: "#f6c46c",
           duration: 0.2,
         });
       }

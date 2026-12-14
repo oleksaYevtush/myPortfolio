@@ -13,6 +13,7 @@ import { projects } from '../data';
 import Card from '../app/components/Card';
 import ScrollToTopButton from './components/ScrollToTopButton';
 import Cursor from "./components/Cursor";
+import { FairyLights, WoodenShelfDivider } from "./components/CozyDecor";
 
 export default function Home({ pageProps }) {
   const container = useRef(null);
@@ -57,17 +58,21 @@ export default function Home({ pageProps }) {
     <main
       ref={container}
       data-scroll-container
-      className="relative flex flex-col min-h-screen bg-gradient-to-br from-[#180f1f] via-[#231227] to-[#3b1f3d] overflow-x-hidden">
+      className="relative flex flex-col min-h-screen bg-gradient-to-br from-[#1a110b] via-[#281810] to-[#3d2316] overflow-x-hidden">
       <AnimatePresence>
         {!loaded && <Loader key="loader2" />}
       </AnimatePresence>
       {loaded && (
         <>
           <Navbar />
+          <FairyLights />
           <div className="container px-4 sm:px-8 md:px-12 lg:px-16 mx-auto mt-2 max-w-7xl">
             <HeroSection />
+            <WoodenShelfDivider />
             <AboutSection />
+            <WoodenShelfDivider />
             <SkillSection />
+            <WoodenShelfDivider />
             <ProjectsSection />
             <div className="pt-4 pb-8 sm:pb-12" id="certificate">
               {projects.map((project, i) => {
@@ -84,6 +89,7 @@ export default function Home({ pageProps }) {
                 );
               })}
             </div>
+            <WoodenShelfDivider />
             <EmailSection />
           </div>
           <Footer />

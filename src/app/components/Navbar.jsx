@@ -32,7 +32,7 @@ const Navbar = () => {
   const [navbarOpen, setNavbarOpen] = useState(false);
 
   return (
-    <nav className="sticky top-0 left-0 right-0 z-50 backdrop-blur-md bg-[#180f1f]/90 border-b border-purple-900/20 transition-all duration-300">
+    <nav className="sticky top-0 left-0 right-0 z-50 backdrop-blur-md bg-[#1a110b]/92 border-b border-amber-900/35 transition-all duration-300">
       <div className="container flex flex-wrap items-center justify-between px-4 sm:px-8 lg:px-12 py-3 mx-auto max-w-7xl">
         <Link
           href={"/"}

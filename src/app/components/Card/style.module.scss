@@ -100,7 +100,7 @@
 
       .descriptionText {
         font-size: 18px;
-        color: #e0cbe1;
+        color: #f3e6d8;
         margin: 0;
         line-height: 1.5;
 
@@ -117,19 +117,19 @@
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        color: #fbcfe8;
+        color: #ffdd8a;
         font-size: 14px;
         font-weight: 600;
         text-decoration: none;
         transition: all 0.2s ease;
         padding: 6px 12px;
         border-radius: 9999px;
-        background: rgba(255, 255, 255, 0.08);
-        border: 1px solid rgba(255, 255, 255, 0.15);
+        background: rgba(246, 196, 108, 0.12);
+        border: 1px solid rgba(246, 196, 108, 0.28);
         width: fit-content;
 
         &:hover {
-          background: rgba(255, 255, 255, 0.18);
+          background: rgba(246, 196, 108, 0.24);
           color: #ffffff;
           transform: translateX(2px);
         }
