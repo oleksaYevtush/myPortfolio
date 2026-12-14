@@ -5,7 +5,6 @@ import AboutSection from "./components/AboutSection";
 import SkillSection from "./components/SkillSection";
 import ProjectsSection from "./components/ProjectsSection";
 import EmailSection from "./components/EmailSection";
-import Footer from "./components/Footer";
 import Loader from "./components/Loader";
 import { useScroll, AnimatePresence } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
@@ -43,7 +42,7 @@ export default function Home({ pageProps }) {
     const timer = setTimeout(() => {
       setLoaded(true);
       document.body.style.cursor = 'default';
-    }, 1200);
+    }, 1800);
 
     return () => {
       cancelled = true;
@@ -92,7 +91,6 @@ export default function Home({ pageProps }) {
             <WoodenShelfDivider />
             <EmailSection />
           </div>
-          <Footer />
           <ScrollToTopButton />
           <Cursor />
         </>

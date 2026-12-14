@@ -42,13 +42,13 @@ const AboutSection = () => {
           variants={containerVariants}
           initial="hidden"
           animate={inView ? "visible" : "hidden"}>
-          <h2 className="mb-4 text-3xl sm:text-4xl lg:text-5xl font-bold font-title text-transparent bg-clip-text bg-gradient-to-r from-[#ffdd8a] via-[#f6ad55] to-[#e07a3d]">
+          <h2 className="mb-3 md:mb-4 text-3xl sm:text-4xl md:text-3xl lg:text-5xl font-bold font-title text-transparent bg-clip-text bg-gradient-to-r from-[#ffdd8a] via-[#f6ad55] to-[#e07a3d]">
             About Me
           </h2>
-          <p className="text-[#f3e6d8] text-base sm:text-lg leading-relaxed font-title">
+          <p className="text-[#f3e6d8] text-base sm:text-lg md:text-[15px] lg:text-lg leading-relaxed font-title">
             I’m an ambitious frontend developer transitioning from medicine to IT, applying key skills like meticulous attention to detail, strong problem-solving capabilities, and rapid learning.
           </p>
-          <p className="text-[#d6c1ab] text-sm sm:text-base mt-4 leading-relaxed font-title">
+          <p className="text-[#d6c1ab] text-sm sm:text-base md:text-sm lg:text-base mt-3 lg:mt-4 leading-relaxed font-title">
             I create clean, maintainable code with modern technologies like React, Next.js, and Tailwind CSS. I am enthusiastic about continuous growth and confident in becoming a valuable, proactive asset to your team and project&apos;s success.
           </p>
         </motion.div>
