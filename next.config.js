@@ -1,7 +1,7 @@
+const { PHASE_DEVELOPMENT_SERVER } = require('next/constants');
+
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+module.exports = (phase) => ({
   output: 'standalone',
-}
-
-module.exports = nextConfig
-
+  ...(phase === PHASE_DEVELOPMENT_SERVER ? { distDir: '.next-dev' } : {}),
+});
