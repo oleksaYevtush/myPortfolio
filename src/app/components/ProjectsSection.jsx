@@ -6,6 +6,15 @@ import { motion, useInView } from "framer-motion";
 
 const projectsData = [
   {
+    id: 11,
+    title: "🧠Mental Hub",
+    description: "React | Tailwind CSS | Zustand | Recharts | framer-motion | Lenis | React-Router",
+    image: "/images/projects/9.webp",
+    tag: ["All", "Tailwind", "React.js"],
+    gitUrl: "https://github.com/oleksaYevtush/MentalHub",
+    previewUrl: "https://mentalhub-nine.vercel.app/",
+  },
+  {
     id: 1,
     title: "🕯️Aroma Haven",
     description: "React | Tailwind CSS | Firebase | React-Hooks | framer-motion | Chatbot | google-authentication | express",

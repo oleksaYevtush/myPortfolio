@@ -63,7 +63,7 @@ const HeroSection = () => {
           <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-96 lg:h-96 rounded-full overflow-hidden p-1 bg-gradient-to-tr from-purple-600 via-pink-500 to-purple-400 shadow-2xl shadow-purple-900/40">
             <div className="w-full h-full rounded-full overflow-hidden bg-[#180f1f] relative">
               <Image
-                src="/images/hero-image.webp"
+                src="/assets/aistudio/Gemini_Generated_Image_ru72yjru72yjru72_e0a2f510.jpeg"
                 alt="Oleksandra Yevtusenko - Frontend Developer"
                 fill
                 sizes="(max-width: 640px) 224px, (max-width: 1024px) 288px, 384px"
