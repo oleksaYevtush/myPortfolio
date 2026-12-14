@@ -28,8 +28,8 @@ const AboutSection = () => {
           animate={inView ? "visible" : "hidden"}>
           <div className="relative w-60 h-60 sm:w-72 sm:h-72 lg:w-[22rem] lg:h-[22rem] rounded-2xl overflow-hidden border-4 border-[#7c4a2d] ring-2 ring-[#f6c46c]/30 shadow-xl shadow-black/50 bg-[#2a1911]">
             <Image
-              className="object-cover"
-              src="/images/about-image.webp"
+              className="object-contain p-2"
+              src="/assets/aistudio/about-image_4dc37e9e.png"
               alt="About Oleksandra"
               fill
               sizes="(max-width: 640px) 240px, (max-width: 1024px) 288px, 350px"
