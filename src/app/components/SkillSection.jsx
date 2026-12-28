@@ -13,8 +13,8 @@ const TAB_DATA = [
     id: "skills",
     icon: skillsIcon,
     content: (
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-10 max-w-2xl mx-auto px-4">
-        <div className="bg-[#2b1a11]/85 p-6 rounded-2xl border border-amber-800/40 backdrop-blur-sm shadow-lg">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-8 max-w-3xl mx-auto">
+        <div className="bg-[#2b1a11]/85 p-4 md:p-6 rounded-2xl border border-amber-800/40 backdrop-blur-sm shadow-lg">
           <h3 className="text-lg font-semibold text-[#ffdd8a] mb-3 border-b border-amber-800/40 pb-2">Core & Styling</h3>
           <ul className="grid grid-cols-2 gap-2 text-sm text-[#f3e6d8]">
             <li className="flex items-center space-x-1.5"><span className="text-[#f6c46c]">▹</span><span>HTML5 / CSS3</span></li>
@@ -27,7 +27,7 @@ const TAB_DATA = [
             <li className="flex items-center space-x-1.5"><span className="text-[#f6c46c]">▹</span><span>Framer Motion</span></li>
           </ul>
         </div>
-        <div className="bg-[#2b1a11]/85 p-6 rounded-2xl border border-amber-800/40 backdrop-blur-sm shadow-lg">
+        <div className="bg-[#2b1a11]/85 p-4 md:p-6 rounded-2xl border border-amber-800/40 backdrop-blur-sm shadow-lg">
           <h3 className="text-lg font-semibold text-[#ffdd8a] mb-3 border-b border-amber-800/40 pb-2">Frameworks & Tools</h3>
           <ul className="grid grid-cols-2 gap-2 text-sm text-[#f3e6d8]">
             <li className="flex items-center space-x-1.5"><span className="text-[#73a86b]">▹</span><span>React / Next.js</span></li>
@@ -48,7 +48,7 @@ const TAB_DATA = [
     id: "experience",
     icon: experienceIcon,
     content: (
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto px-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
         <div className="bg-[#2b1a11]/85 p-5 rounded-2xl border border-amber-800/40 flex flex-col justify-between shadow-lg hover:border-[#f6c46c]/55 transition-all">
           <div>
             <span className="text-xs uppercase tracking-wider text-[#f6c46c] font-semibold">since 2023</span>
@@ -64,7 +64,7 @@ const TAB_DATA = [
             <Image
               src="/images/hospital_site.webp"
               alt="Kyiv hospital project"
-              className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+              className="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-300"
               width={400}
               height={225}
               loading="lazy"
@@ -86,7 +86,7 @@ const TAB_DATA = [
             <Image
               src="/images/anti-corruption.webp"
               alt="Anti-corruption project"
-              className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+              className="w-full aspect-video object-cover group-hover:scale-105 transition-transform duration-300"
               width={400}
               height={225}
               loading="lazy"
@@ -107,7 +107,7 @@ const SkillSection = () => {
 
   return (
     <section className="text-[#f3e6d8] py-8 sm:py-16" id="skill">
-      <div className="flex flex-row justify-center gap-4 sm:gap-8 font-title mb-8">
+      <div className="flex flex-row justify-center gap-2 sm:gap-8 font-title mb-8">
         {TAB_DATA.map((t) => (
           <TabButton
             key={t.id}

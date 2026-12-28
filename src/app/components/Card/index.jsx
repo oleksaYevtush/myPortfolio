@@ -18,7 +18,7 @@ const Card = ({i, title, description, src, link, color, progress, range, targetS
   return (
     <div ref={container} className={styles.cardContainer}>
       <motion.div 
-        style={{ backgroundColor: color, scale, translateY: `calc(-1vh + ${i * 12}px)` }} 
+        style={{ backgroundColor: color, '--card-scale': scale, '--card-offset': `calc(-1vh + ${i * 12}px)` }}
         className={styles.card}>        
         <h2 className={styles.title}>{title}</h2>
         <div className={styles.body}>

@@ -122,7 +122,7 @@ export const CozyCatCompanion = () => {
       onClick={handlePet}
       aria-label="Pet the sleeping ginger cat"
       title="Pet the cat"
-      className="group relative inline-flex items-center gap-2.5 px-3 py-1.5 rounded-xl bg-[#2a1911]/85 border border-amber-700/40 hover:border-[#f6c46c]/70 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f6c46c] cursor-pointer">
+      className="group relative inline-flex items-center justify-center gap-2.5 px-3 py-1.5 rounded-xl bg-[#2a1911]/85 border border-amber-700/40 hover:border-[#f6c46c]/70 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f6c46c] cursor-pointer">
       <AnimatePresence>
         {purring ? (
           <motion.span
@@ -196,7 +196,7 @@ export const SteamingCoffeeCup = () => {
       onClick={handleSip}
       aria-label="Fresh coffee steam"
       title="Warm coffee"
-      className="group inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#2a1911]/85 border border-amber-700/40 hover:border-[#f6c46c]/70 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f6c46c] cursor-pointer">
+      className="group inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-xl bg-[#2a1911]/85 border border-amber-700/40 hover:border-[#f6c46c]/70 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f6c46c] cursor-pointer">
       <div className="relative w-7 h-7 flex items-end justify-center">
         <motion.svg
           width="28"

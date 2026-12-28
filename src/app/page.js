@@ -76,7 +76,7 @@ export default function Home({ pageProps }) {
         <MotionConfig reducedMotion="user">
           <Navbar />
           <FairyLights />
-          <div className="container px-4 sm:px-8 md:px-12 lg:px-16 mx-auto mt-2 max-w-7xl">
+          <div className="w-full px-4 sm:px-8 md:px-10 lg:px-16 mx-auto mt-2 max-w-7xl">
             <HeroSection />
             <WoodenShelfDivider />
             <AboutSection />

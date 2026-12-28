@@ -6,7 +6,7 @@ import Link from "next/link";
 const ProjectCard = ({ imgUrl, title, description, gitUrl, previewUrl }) => {
   return (
     <div className="flex flex-col h-full rounded-2xl overflow-hidden border border-amber-800/40 bg-[#2b1a11]/85 hover:border-[#f6c46c]/60 transition-all duration-300 shadow-lg hover:shadow-amber-950/50 group">
-      <div className="relative h-48 sm:h-52 w-full overflow-hidden">
+      <div className="relative aspect-video w-full overflow-hidden">
         <Image
           src={imgUrl}
           alt=""
@@ -38,7 +38,7 @@ const ProjectCard = ({ imgUrl, title, description, gitUrl, previewUrl }) => {
           )}
         </div>
       </div>
-      <div className="flex flex-col flex-1 justify-between p-5 text-[#faf3e6]">
+      <div className="flex flex-col flex-1 justify-between p-4 xl:p-5 text-[#faf3e6]">
         <div>
           <h3 className="mb-2 text-lg sm:text-xl font-bold font-title text-[#faf3e6] text-center md:text-left">
             {title}
@@ -48,7 +48,7 @@ const ProjectCard = ({ imgUrl, title, description, gitUrl, previewUrl }) => {
           </p>
         </div>
         {/* Direct links visible on all devices, especially touch/mobile */}
-        <div className="flex items-center justify-center md:justify-start gap-3 mt-4 pt-3 border-t border-amber-900/35">
+        <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 xl:gap-3 mt-4 pt-3 border-t border-amber-900/35">
           {gitUrl && gitUrl !== "/" && (
             <Link
               href={gitUrl}
@@ -64,7 +64,7 @@ const ProjectCard = ({ imgUrl, title, description, gitUrl, previewUrl }) => {
               href={previewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 text-xs text-[#a4d49c] hover:text-white px-3 py-1.5 rounded-full bg-[#243622]/70 hover:bg-[#324a2f] transition-colors">
+              className="flex items-center gap-1.5 text-xs whitespace-nowrap text-[#a4d49c] hover:text-white px-3 py-1.5 rounded-full bg-[#243622]/70 hover:bg-[#324a2f] transition-colors">
               <EyeIcon className="h-4 w-4" />
               <span>Live Demo</span>
             </Link>

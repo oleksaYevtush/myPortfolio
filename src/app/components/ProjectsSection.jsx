@@ -156,10 +156,11 @@ const ProjectsSection = () => {
           isSelected={tag === "Tailwind"}
         />
       </div>
-      <ul ref={ref} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mt-6">
+      <ul ref={ref} className="flex flex-wrap justify-center gap-6 lg:gap-8 mt-6">
         {filteredProjects.map((project, index) => (
           <motion.li
             key={project.id}
+            className="min-w-0 basis-full sm:basis-[calc((100%-1.5rem)/2)] lg:basis-[calc((100%-4rem)/3)]"
             variants={cardVariants}
             initial="initial"
             animate={isInView ? "animate" : "initial"}

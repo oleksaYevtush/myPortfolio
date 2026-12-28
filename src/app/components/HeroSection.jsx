@@ -16,11 +16,11 @@ const HeroSection = () => {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
           className="relative z-10 lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start">
-          <h1 className="mb-4 text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-[#faf3e6] leading-tight">
+          <h1 className="mb-4 min-h-[2lh] text-[clamp(1.875rem,7.5vw,3.75rem)] lg:text-[clamp(3.5rem,5.85vw,4.5rem)] font-bold text-[#faf3e6] leading-tight">
             <span className="text-transparent font-title bg-clip-text bg-gradient-to-r from-[#ffdd8a] via-[#f6ad55] to-[#e07a3d]">
               Hello, I&apos;m{" "}
             </span>
-            <br className="hidden sm:inline" />
+            <br />
             {reducedMotion ? (
               <span className="font-title text-[#f6c46c]">&gt;_Oleksandra</span>
             ) : <TypeAnimation
@@ -64,8 +64,8 @@ const HeroSection = () => {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative z-10 lg:col-span-5 flex flex-col justify-center items-center gap-4">
-          <HangingPixelPlant className="hidden sm:block absolute -top-8 right-2 lg:-right-2 z-20" />
-          <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-96 lg:h-96 rounded-full overflow-hidden p-1.5 bg-gradient-to-tr from-[#e07a3d] via-[#f6c46c] to-[#73a86b] shadow-2xl shadow-amber-950/60">
+          <HangingPixelPlant className="hidden sm:block absolute -top-8 right-2 lg:right-0 z-20" />
+          <div className="relative aspect-square w-full max-w-[14rem] sm:max-w-[18rem] lg:max-w-sm rounded-full overflow-hidden p-1.5 bg-gradient-to-tr from-[#e07a3d] via-[#f6c46c] to-[#73a86b] shadow-2xl shadow-amber-950/60">
             <div className="w-full h-full rounded-full overflow-hidden bg-[#1a110b] relative">
               <Image
                 src="/assets/aistudio/Gemini_Generated_Image_ru72yjru72yjru72_e0a2f510.jpeg"
@@ -77,7 +77,7 @@ const HeroSection = () => {
               />
             </div>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-3">
+          <div className="flex flex-col min-[420px]:flex-row lg:max-xl:flex-col items-stretch justify-center gap-3">
             <CozyCatCompanion />
             <SteamingCoffeeCup />
           </div>

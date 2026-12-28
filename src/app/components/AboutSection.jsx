@@ -26,7 +26,7 @@ const AboutSection = () => {
           variants={containerVariants}
           initial="hidden"
           animate={inView ? "visible" : "hidden"}>
-          <div className="relative w-60 h-60 sm:w-72 sm:h-72 lg:w-[22rem] lg:h-[22rem] rounded-2xl overflow-hidden border-4 border-[#7c4a2d] ring-2 ring-[#f6c46c]/30 shadow-xl shadow-black/50 bg-[#2a1911]">
+          <div className="relative aspect-square w-full max-w-[15rem] sm:max-w-[18rem] lg:max-w-[22rem] rounded-2xl overflow-hidden border-4 border-[#7c4a2d] ring-2 ring-[#f6c46c]/30 shadow-xl shadow-black/50 bg-[#2a1911]">
             <Image
               className="object-contain p-2"
               src="/assets/aistudio/about-image_4dc37e9e.png"

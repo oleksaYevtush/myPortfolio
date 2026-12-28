@@ -19,7 +19,7 @@ const EmailSection = () => {
         <h2 className="my-2 text-3xl sm:text-4xl lg:text-5xl font-bold font-title text-transparent bg-clip-text bg-gradient-to-r from-[#ffdd8a] via-[#f6ad55] to-[#e07a3d]">
           Let&apos;s Connect
         </h2>
-        <div className="text-[#e6d5c3] my-4 max-w-md text-sm sm:text-base leading-relaxed space-y-2">
+        <div className="text-[#e6d5c3] my-4 max-w-md min-w-0 [overflow-wrap:anywhere] text-sm sm:text-base leading-relaxed space-y-2">
           <p>👋 I will be glad to see you in my contacts.</p>
           <p>
             Email:{" "}
@@ -63,8 +63,8 @@ const EmailSection = () => {
         </div>
       </div>
       <div className="z-10 flex justify-center items-center relative">
-        <HangingPixelPlant className="hidden sm:block absolute -top-6 left-4 lg:left-8 z-20" />
-        <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+        <HangingPixelPlant className="hidden sm:block absolute -top-6 left-2 lg:left-8 z-20" />
+        <div className="relative w-full aspect-square max-w-[16rem] sm:max-w-xs lg:max-w-sm">
           <Image
             src="/assets/aistudio/connect_2dc31450.png"
             alt="Connect with Oleksandra"
