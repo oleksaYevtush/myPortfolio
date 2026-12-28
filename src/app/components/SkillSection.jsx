@@ -52,7 +52,7 @@ const TAB_DATA = [
         <div className="bg-[#2b1a11]/85 p-5 rounded-2xl border border-amber-800/40 flex flex-col justify-between shadow-lg hover:border-[#f6c46c]/55 transition-all">
           <div>
             <span className="text-xs uppercase tracking-wider text-[#f6c46c] font-semibold">since 2023</span>
-            <h4 className="text-xl font-bold text-[#faf3e6] mt-1">Frontend Developer</h4>
+            <h3 className="text-xl font-bold text-[#faf3e6] mt-1">Frontend Developer</h3>
             <p className="text-[#e07a3d] text-sm mb-1 font-medium">Baza Trainee Ukraine</p>
             <p className="text-xs text-[#d6c1ab] mb-4">Project: For Kyiv hospital</p>
           </div>
@@ -74,7 +74,7 @@ const TAB_DATA = [
         <div className="bg-[#2b1a11]/85 p-5 rounded-2xl border border-amber-800/40 flex flex-col justify-between shadow-lg hover:border-[#f6c46c]/55 transition-all">
           <div>
             <span className="text-xs uppercase tracking-wider text-[#f6c46c] font-semibold">since 2024</span>
-            <h4 className="text-xl font-bold text-[#faf3e6] mt-1">Frontend Developer</h4>
+            <h3 className="text-xl font-bold text-[#faf3e6] mt-1">Frontend Developer</h3>
             <p className="text-[#e07a3d] text-sm mb-1 font-medium">Baza Trainee Ukraine</p>
             <p className="text-xs text-[#d6c1ab] mb-4">Project: antiCorruption</p>
           </div>

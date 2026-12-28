@@ -30,7 +30,8 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  scroll-padding-top: 76px;
+  overflow-x: clip;
 }
 
 body {
@@ -41,7 +42,7 @@ body {
       rgb(var(--background-end-rgb))
     )
     rgb(var(--background-start-rgb));
-  overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100vh;
 }
 
@@ -70,7 +71,13 @@ body {
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-@media (pointer: coarse) {
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
   .cursor {
     display: none !important;
   }

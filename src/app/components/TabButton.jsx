@@ -12,13 +12,14 @@ const TabButton = ({ active, selectTab, children, icon }) => {
 
   return (
     <button
+      aria-pressed={active}
       onClick={selectTab}
-      className="flex flex-col items-center px-4 py-2 group focus:outline-none">
+      className="flex flex-col items-center px-4 py-2 group focus-visible:ring-2 focus-visible:ring-[#f6c46c]">
       <div className="flex items-center space-x-2">
         <span className={`text-lg sm:text-2xl lg:text-3xl font-semibold transition-colors duration-200 ${buttonClasses}`}>
           {children}
         </span>
-        {icon && <Image src={icon} alt="Icon" className="w-5 h-5 sm:w-6 sm:h-6 object-contain" />}
+        {icon && <Image src={icon} alt="" className="w-5 h-5 sm:w-6 sm:h-6 object-contain" />}
       </div>
       <motion.div
         initial="default"

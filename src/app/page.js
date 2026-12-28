@@ -6,7 +6,7 @@ import SkillSection from "./components/SkillSection";
 import ProjectsSection from "./components/ProjectsSection";
 import EmailSection from "./components/EmailSection";
 import Loader from "./components/Loader";
-import { useScroll, AnimatePresence } from "framer-motion";
+import { useScroll, AnimatePresence, MotionConfig } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import { projects } from '../data';
 import Card from '../app/components/Card';
@@ -24,6 +24,11 @@ export default function Home({ pageProps }) {
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setLoaded(true);
+      return;
+    }
+
     let locomotiveInstance = null;
     let cancelled = false;
 
@@ -53,16 +58,22 @@ export default function Home({ pageProps }) {
     };
   }, []);
 
+  useEffect(() => {
+    if (loaded && location.hash) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+    }
+  }, [loaded]);
+
   return (
     <main
       ref={container}
       data-scroll-container
-      className="relative flex flex-col min-h-screen bg-gradient-to-br from-[#1a110b] via-[#281810] to-[#3d2316] overflow-x-hidden">
+      className="relative flex flex-col min-h-screen bg-gradient-to-br from-[#1a110b] via-[#281810] to-[#3d2316] overflow-x-clip">
       <AnimatePresence>
         {!loaded && <Loader key="loader2" />}
       </AnimatePresence>
       {loaded && (
-        <>
+        <MotionConfig reducedMotion="user">
           <Navbar />
           <FairyLights />
           <div className="container px-4 sm:px-8 md:px-12 lg:px-16 mx-auto mt-2 max-w-7xl">
@@ -93,7 +104,7 @@ export default function Home({ pageProps }) {
           </div>
           <ScrollToTopButton />
           <Cursor />
-        </>
+        </MotionConfig>
       )}
     </main>
   );

@@ -13,6 +13,7 @@ export const viewport = {
 export const metadata = {
   title: 'Oleksa Yevtush | Frontend Developer Portfolio',
   description: 'Portfolio website showcasing frontend development projects, skills, and experience built with Next.js and Tailwind CSS.',
+  alternates: { canonical: 'https://portfolio-oleksa-yevtush.vercel.app/' },
   openGraph: {
     title: 'Oleksa Yevtush | Frontend Developer Portfolio',
     description: 'Portfolio website showcasing frontend development projects, skills, and experience built with Next.js and Tailwind CSS.',

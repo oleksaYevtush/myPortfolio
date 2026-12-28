@@ -1,5 +1,5 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export const FairyLights = () => {
@@ -107,9 +107,13 @@ export const HangingPixelPlant = ({ className = "" }) => (
 export const CozyCatCompanion = () => {
   const [purring, setPurring] = useState(false);
 
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+
   const handlePet = () => {
+    clearTimeout(timer.current);
     setPurring(true);
-    setTimeout(() => setPurring(false), 2400);
+    timer.current = setTimeout(() => setPurring(false), 2400);
   };
 
   return (
@@ -177,9 +181,13 @@ export const CozyCatCompanion = () => {
 export const SteamingCoffeeCup = () => {
   const [steamBoost, setSteamBoost] = useState(false);
 
+  const timer = useRef(null);
+  useEffect(() => () => clearTimeout(timer.current), []);
+
   const handleSip = () => {
+    clearTimeout(timer.current);
     setSteamBoost(true);
-    setTimeout(() => setSteamBoost(false), 1200);
+    timer.current = setTimeout(() => setSteamBoost(false), 1200);
   };
 
   return (

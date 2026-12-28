@@ -6,7 +6,7 @@ const Cursor = () => {
 
   useEffect(() => {
     // Disable on touch devices
-    if (typeof window === 'undefined' || window.matchMedia('(pointer: coarse)').matches) {
+    if (typeof window === 'undefined' || window.matchMedia('(pointer: coarse), (prefers-reduced-motion: reduce)').matches) {
       return;
     }
 
@@ -24,6 +24,7 @@ const Cursor = () => {
         x: e.clientX - 18,
         y: e.clientY - 18,
         duration: 0.15,
+        overwrite: "auto",
         ease: "power2.out",
       });
     };
@@ -58,6 +59,7 @@ const Cursor = () => {
     document.addEventListener("mouseout", onMouseOut);
 
     return () => {
+      gsap.killTweensOf(cursor);
       window.removeEventListener("mousemove", onMouseMove);
       document.removeEventListener("mouseover", onMouseOver);
       document.removeEventListener("mouseout", onMouseOut);

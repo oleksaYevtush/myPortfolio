@@ -1,15 +1,21 @@
 import React from "react";
 import { CodeBracketIcon, EyeIcon } from "@heroicons/react/24/outline";
+import Image from "next/image";
 import Link from "next/link";
 
 const ProjectCard = ({ imgUrl, title, description, gitUrl, previewUrl }) => {
   return (
     <div className="flex flex-col h-full rounded-2xl overflow-hidden border border-amber-800/40 bg-[#2b1a11]/85 hover:border-[#f6c46c]/60 transition-all duration-300 shadow-lg hover:shadow-amber-950/50 group">
-      <div
-        className="relative h-48 sm:h-52 w-full bg-cover bg-center overflow-hidden"
-        style={{ backgroundImage: `url(${imgUrl})` }}>
+      <div className="relative h-48 sm:h-52 w-full overflow-hidden">
+        <Image
+          src={imgUrl}
+          alt=""
+          fill
+          sizes="(min-width: 1280px) 362px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          className="object-cover"
+        />
         {/* Desktop hover overlay */}
-        <div className="overlay items-center justify-center absolute top-0 left-0 w-full h-full bg-[#1a110b]/85 opacity-0 group-hover:opacity-100 transition-opacity duration-300 hidden md:flex gap-4">
+        <div className="overlay items-center justify-center absolute top-0 left-0 w-full h-full bg-[#1a110b]/85 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300 hidden md:flex gap-4">
           {gitUrl && gitUrl !== "/" && (
             <Link
               href={gitUrl}
@@ -34,9 +40,9 @@ const ProjectCard = ({ imgUrl, title, description, gitUrl, previewUrl }) => {
       </div>
       <div className="flex flex-col flex-1 justify-between p-5 text-[#faf3e6]">
         <div>
-          <h5 className="mb-2 text-lg sm:text-xl font-bold font-title text-[#faf3e6] text-center md:text-left">
+          <h3 className="mb-2 text-lg sm:text-xl font-bold font-title text-[#faf3e6] text-center md:text-left">
             {title}
-          </h5>
+          </h3>
           <p className="text-[#d6c1ab] text-xs sm:text-sm font-title leading-relaxed text-center md:text-left">
             {description}
           </p>

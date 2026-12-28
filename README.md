@@ -9,7 +9,7 @@
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 [![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)](https://gsap.com/)
 
-**[🌐 Live demo](ПОСИЛАННЯ_НА_САЙТ)** · **[✈️ Telegram](https://t.me/OlexaEvtush)** · **[🐙 GitHub](https://github.com/oleksaYevtush)**
+**[🌐 Live demo](https://portfolio-oleksa-yevtush.vercel.app/)** · **[✈️ Telegram](https://t.me/OlexaEvtush)** · **[🐙 GitHub](https://github.com/oleksaYevtush)**
 
 <!-- Встав сюди гіфку або скріншот: ![Preview](./public/preview.gif) -->
 

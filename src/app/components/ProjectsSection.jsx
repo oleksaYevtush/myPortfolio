@@ -47,7 +47,7 @@ const projectsData = [
     description: "ReactHooks | API | SCSS | Bootstrap | adaptive",
     image: "/images/projects/2.webp",
     tag: ["All", "React.js"],
-    gitUrl: "https://github.com/olexaevtush/DishDelight",
+    gitUrl: "https://github.com/oleksaYevtush/DishDelight",
     previewUrl: "https://dishdelight.vercel.app",
   },
   {
@@ -56,7 +56,7 @@ const projectsData = [
     description: "React-Hooks | API | SCSS",
     image: "/images/projects/3.webp",
     tag: ["All", "React.js"],
-    gitUrl: "https://github.com/olexaevtush/Booklib",
+    gitUrl: "https://github.com/oleksaYevtush/Booklib",
     previewUrl: "https://booklib-react.vercel.app",
   },
   {
@@ -74,8 +74,8 @@ const projectsData = [
     description: "Bootstrap | JS | animation",
     image: "/images/projects/5.webp",
     tag: ["All", "CSS"],
-    gitUrl: "https://github.com/olexaevtush/Skincare",
-    previewUrl: "https://olexaevtush.github.io/Skincare/",
+    gitUrl: "https://github.com/oleksaYevtush/Skincare",
+    previewUrl: "https://oleksayevtush.github.io/Skincare/",
   },
   {
     id: 8,
@@ -83,7 +83,7 @@ const projectsData = [
     description: "JS | React-Hooks | fetch",
     image: "/images/projects/6.webp",
     tag: ["All", "React.js"],
-    gitUrl: "https://github.com/olexaevtush/react-namelist",
+    gitUrl: "https://github.com/oleksaYevtush/react-namelist",
     previewUrl: "https://react-namelist-olexaevtush.vercel.app",
   },
   {
@@ -92,8 +92,8 @@ const projectsData = [
     description: "JS | adaptive | animation",
     image: "/images/projects/7.webp",
     tag: ["All", "CSS"],
-    gitUrl: "https://github.com/olexaevtush/FavoriteTour",
-    previewUrl: "https://olexaevtush.github.io/FavoriteTour/",
+    gitUrl: "https://github.com/oleksaYevtush/FavoriteTour",
+    previewUrl: "https://oleksayevtush.github.io/FavoriteTour/",
   },
   {
     id: 10,

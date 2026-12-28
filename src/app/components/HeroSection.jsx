@@ -2,11 +2,12 @@
 import React from "react";
 import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 import { HangingPixelPlant, CozyCatCompanion, SteamingCoffeeCup } from "./CozyDecor";
 
 const HeroSection = () => {
+  const reducedMotion = useReducedMotion();
   return (
     <section className="py-6 sm:py-10 md:py-14 lg:py-16 relative">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -20,7 +21,9 @@ const HeroSection = () => {
               Hello, I&apos;m{" "}
             </span>
             <br className="hidden sm:inline" />
-            <TypeAnimation 
+            {reducedMotion ? (
+              <span className="font-title text-[#f6c46c]">&gt;_Oleksandra</span>
+            ) : <TypeAnimation
               sequence={[
                 ">_Oleksandra",
                 1000,
@@ -32,7 +35,7 @@ const HeroSection = () => {
               wrapper="span"
               speed={50}
               repeat={Infinity}
-              className="font-title text-[#f6c46c]" />
+              className="font-title text-[#f6c46c]" />}
           </h1>
           <p className="text-[#e6d5c3] text-base sm:text-lg mb-6 max-w-xl font-title">
             Junior Frontend Developer transitioning into tech from healthcare, bringing a problem-solving mindset and a growing set of skills in React, JavaScript, and responsive design
